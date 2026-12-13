@@ -1,0 +1,115 @@
+From 15a0e499c27f128f453714e4284e9e9b68e5a77b Mon Sep 17 00:00:00 2001
+From: Valerya Dias <valeryadb@users.noreply.github.com>
+Date: Sun, 13 Dec 2026 00:08:29 -0300
+Subject: [PATCH] =?UTF-8?q?Corrige=20ortografia=20e=20nome=20do=20arquivo?=
+ =?UTF-8?q?=20do=20portf=C3=B3lio?=
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01UWXYpFhGJftAU6PkaBvzuK
+---
+ README.md                                           |   2 +-
+ portfolio/README.md                                 |   2 +-
+ .../assets/img/{postifolio.jpg => portfolio.jpg}    | Bin
+ portfolio/index.html                                |  10 +++++-----
+ portfolio/main.js                                   |   2 +-
+ 5 files changed, 8 insertions(+), 8 deletions(-)
+ rename portfolio/assets/img/{postifolio.jpg => portfolio.jpg} (100%)
+
+diff --git a/README.md b/README.md
+index fe37c4f..91e08f2 100644
+--- a/README.md
++++ b/README.md
+@@ -4,7 +4,7 @@ Landing page profissional construída com arquitetura limpa de 3 camadas:
+ HTML5 semântico, CSS3 com design tokens e JavaScript modular — sem
+ frameworks e sem build, por decisão de projeto.
+ 
+-🚀 **Link do projeto:** [valeryadb.github.io/portfolio](https://postfolio-umber.vercel.app/) <!-- atualize após o deploy -->
++🚀 **Link do projeto:** [postfolio-umber.vercel.app](https://postfolio-umber.vercel.app/)
+ 
+ ---
+ 
+diff --git a/portfolio/README.md b/portfolio/README.md
+index 5d9eaed..72284ec 100644
+--- a/portfolio/README.md
++++ b/portfolio/README.md
+@@ -4,7 +4,7 @@ Landing page profissional construída com arquitetura limpa de 3 camadas:
+ HTML5 semântico, CSS3 com design tokens e JavaScript modular — sem
+ frameworks e sem build, por decisão de projeto.
+ 
+-🚀 **Link do projeto:** [valeryadb.github.io/portfolio](https://valeryadb.github.io/portfolio/) <!-- atualize após o deploy -->
++🚀 **Link do projeto:** [postfolio-umber.vercel.app](https://postfolio-umber.vercel.app/)
+ 
+ ---
+ 
+diff --git a/portfolio/assets/img/postifolio.jpg b/portfolio/assets/img/portfolio.jpg
+similarity index 100%
+rename from portfolio/assets/img/postifolio.jpg
+rename to portfolio/assets/img/portfolio.jpg
+diff --git a/portfolio/index.html b/portfolio/index.html
+index aa45664..c35c463 100644
+--- a/portfolio/index.html
++++ b/portfolio/index.html
+@@ -237,7 +237,7 @@
+             <article class="story" id="proj-portfolio" data-preview="https://postfolio-umber.vercel.app/">
+               <figure class="photo">
+                 <img
+-                  src="assets/img/postifolio.jpg"
++                  src="assets/img/portfolio.jpg"
+                   alt="Primeira página do portfólio editorial"
+                   loading="lazy"
+                 />
+@@ -408,7 +408,7 @@
+               Antes do código, vieram os tabuleiros e os tatames: comecei no
+               xadrez em 2014 e, no ano seguinte, no karatê. Em 2015 fui campeã
+               estadual de xadrez e terminei o ano entre os dez primeiros do
+-              Brasil; no karatê, competi dos Jogos Escolares da Juventude, e ao
++              Brasil; no karatê, competi desde os Jogos Escolares da Juventude até o
+               Campeonato Brasileiro de Karatê. Mais do que resultados, o esporte
+               me deixou hábitos que carrego até hoje para o código: disciplina
+               de treino, paciência para pensar antes de cada jogada e respeito
+@@ -416,7 +416,7 @@
+             </p>
+             <p>
+               Trabalho desde os 16 anos, quando entrei como jovem aprendiz.
+-              Passei pelo atendimento, pelas vendas e conciliação de dados em
++              Passei pelo atendimento, pelas vendas e pela conciliação de dados em
+               ERPs — e foi nesse caminho que percebi que o que eu mais gostava
+               era entender a regra de negócio por trás de cada tela.
+             </p>
+@@ -581,7 +581,7 @@
+ 
+         <p class="career-lede">
+           Trabalho desde os 16 anos, quando comecei como jovem aprendiz — e de
+-          lá pra cá nunca saí do modo aprendizado: a cada fase da vida, uma
++          lá para cá nunca saí do modo aprendizado: a cada fase da vida, uma
+           formação nova e dedicação por inteiro.
+         </p>
+ 
+@@ -1374,7 +1374,7 @@
+           <article class="ad ad-form">
+             <h3>Conte sobre o seu projeto</h3>
+             <p>
+-              Descreva a ideia em poucas linhas — a mensagem chega pronta pra
++              Descreva a ideia em poucas linhas — a mensagem chega pronta para
+               mim no canal que você escolher.
+             </p>
+             <form id="projectForm">
+diff --git a/portfolio/main.js b/portfolio/main.js
+index 6946d37..e177bca 100644
+--- a/portfolio/main.js
++++ b/portfolio/main.js
+@@ -44,7 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
+ 
+   // Botão flutuante de WhatsApp (exibido após 20s)
+   const messageText = encodeURIComponent(
+-    "Olá Valérya, vi seu portfólio e gostaria de tirar algumas dúvidas!"
++    "Olá, Valérya! Vi seu portfólio e gostaria de tirar algumas dúvidas!"
+   );
+   const whatsappUrl = `https://wa.me/5561981715225?text=${messageText}`;
+ 
+-- 
+2.43.0
+
