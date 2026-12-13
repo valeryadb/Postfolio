@@ -44,7 +44,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Botão flutuante de WhatsApp (exibido após 20s)
   const messageText = encodeURIComponent(
-    "Olá Valérya, vi seu portfólio e gostaria de tirar algumas dúvidas!"
+    "Olá, Valérya! Vi seu portfólio e gostaria de tirar algumas dúvidas!"
   );
   const whatsappUrl = `https://wa.me/5561981715225?text=${messageText}`;
 
